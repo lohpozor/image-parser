@@ -1,0 +1,21 @@
+# Секреты и локальная конфигурация
+.env
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Скачанные изображения
+vk_images_mystic/
+vk_images/
+
+# Кэш и артефакты Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+
+# Частичные загрузки
+*.part
